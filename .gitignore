@@ -1,0 +1,31 @@
+# SQLite databases and journal files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary and local operating-system files
+*.tmp
+*.temp
+*.log
+.DS_Store
+Thumbs.db
